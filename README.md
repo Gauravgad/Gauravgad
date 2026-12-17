@@ -1,109 +1,121 @@
 
 <div align="center">
 
-# 🎓 EducationSphere
+# 👋 Hey, I'm Gaurav Gadhari
 
-### Empowering Students Through Digital Learning
+### 💻 Aspiring Full Stack Developer
 
-A student-focused educational platform designed to make learning more accessible, organized, and engaging.
+Building the Web, One Line of Code at a Time 🚀
 
-[![GitHub repo](https://img.shields.io/badge/GitHub-EducationSphere-181717?style=for-the-badge&logo=github)](https://github.com/Gauravgad/educationsphere)
+[![GitHub followers](https://img.shields.io/github/followers/Gauravgad?style=social)](https://github.com/Gauravgad)
+[![GitHub stars](https://img.shields.io/github/stars/Gauravgad?style=social)](https://github.com/Gauravgad)
 
 </div>
 
 ---
 
-## 📖 About The Project
+## 👨‍💻 About Me
 
-**EducationSphere** is an educational platform focused on supporting students in their learning journey.
+- 🌱 Currently learning **Full Stack Web Development**
+- 💻 Passionate about building modern and responsive web applications
+- 🎨 Interested in Frontend and Backend Development
+- 🚀 Improving my skills through real-world projects
+- 🎯 Goal: Become a skilled Full Stack Developer
+- 🤝 Always ready to learn and collaborate on interesting projects
 
-The project aims to provide a digital learning experience through a user-friendly interface and modern web technologies.
+---
 
-This project is part of my journey as an aspiring Full Stack Developer.
+## 🛠️ Tech Stack
 
-## ✨ Project Highlights
+### 🎨 Frontend Development
 
-- 🎓 Student-focused educational platform
-- 💻 Web-based learning experience
-- 🎨 User-friendly interface
-- 📚 Designed around educational needs
-- 🚀 Developed as a practical web development project
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-## 🛠️ Technologies Used
+### ⚙️ Backend Development
 
-Add the technologies actually used in this project:
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-<!-- Update these based on your project -->
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Node.js
-- Express.js
-- MongoDB
+### 🗄️ Database
 
-## 📸 Screenshots
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
 
-Add screenshots of your project here.
+### 🔧 Tools & Technologies
 
-<!-- Example:
-![EducationSphere Homepage](screenshots/homepage.png)
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
-## ⚙️ Getting Started
+---
 
-### 1. Clone the repository
+## 📂 Featured Projects
 
-```bash
-git clone https://github.com/Gauravgad/educationsphere.git
-```
+### 🛒 E-Commerce
+An e-commerce project focused on online shopping functionality.
 
-### 2. Navigate to the project directory
+### 🎓 EducationSphere
+An education-related project designed to support learning.
 
-```bash
-cd educationsphere
-```
+Check out my repositories for more projects:
 
-### 3. Install dependencies
+👉 [Explore My GitHub Repositories](https://github.com/Gauravgad?tab=repositories)
 
-If your project uses Node.js:
+---
 
-```bash
-npm install
-```
+## 📊 GitHub Statistics
 
-### 4. Run the project
+<div align="center">
 
-If configured with an npm start script:
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gauravgad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-```bash
-npm start
-```
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravgad&layout=compact&theme=tokyonight&hide_border=true" />
 
-Check your project's package.json for the correct start command.
+</div>
 
-## 🎯 Future Improvements
+---
 
-- Enhance the student learning experience
-- Improve the user interface
-- Add useful educational features
-- Improve overall performance
+## 🔥 Contribution Streak
 
-## 👨‍💻 Developer
+<div align="center">
 
-**Gaurav Gadhari**
+<img src="https://streak-stats.demolab.com?user=Gauravgad&theme=tokyonight&hide_border=true" />
 
-Aspiring Full Stack Developer
+</div>
 
-- GitHub: [@Gauravgad](https://github.com/Gauravgad)
-- Project: [EducationSphere](https://github.com/Gauravgad/educationsphere)
+---
+
+## 🎯 2026 Goals
+
+- [ ] Master JavaScript
+- [ ] Improve React.js skills
+- [ ] Learn Node.js and Express.js
+- [ ] Build full-stack web applications
+- [ ] Work with MongoDB databases
+- [ ] Contribute to open-source projects
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Gauravgad">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### 🌟 Learning Today, Leading Tomorrow!
+### 💡 "Code. Learn. Build. Repeat."
 
-**Thanks for visiting EducationSphere!**
+⭐ Thanks for visiting my profile!
 
 </div>
