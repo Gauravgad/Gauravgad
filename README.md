@@ -1,15 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Gaurav%20Gadhari&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:1D4ED8,100:06B6D4&height=220&section=header&text=GAURAV%20GADHARI&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descSize=15&descAlignY=65"/>
 
-# Hi, I'm Gaurav 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Aspiring+Full+Stack+Developer;Building+Modern+Web+Applications;Learning+Something+New+Every+Day" />
 
-### 💻 Aspiring Full Stack Developer
+<br/>
 
-*Building ideas into digital experiences.*
+<a href="https://github.com/Gauravgad">
+<img src="https://img.shields.io/badge/GitHub-Gauravgad-0f172a?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Gauravgad-181717?style=for-the-badge&logo=github)](https://github.com/Gauravgad)
+<a href="https://github.com/Gauravgad?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-1d4ed8?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
 
@@ -17,58 +21,84 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Gaurav Gadhari**, an aspiring Full Stack Developer passionate about technology and web development.
+```javascript
+const gaurav = {
+    name: "Gaurav Gadhari",
+    role: "Aspiring Full Stack Developer",
+    currentlyLearning: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+    ],
+    frontend: ["HTML", "CSS", "JavaScript", "React"],
+    backend: ["Node.js", "Express.js"],
+    database: ["MongoDB"],
+    tools: ["Git", "GitHub", "VS Code"],
+    goal: "Build amazing full-stack applications"
+};
+```
 
-- 🌱 Currently learning Full Stack Development.
-- 🎨 Exploring modern frontend development.
-- ⚙️ Learning backend technologies and databases.
-- 🚀 Building projects to improve my practical skills.
-- 🎯 Working towards becoming a professional Full Stack Developer.
-
----
-
-## 🛠️ My Tech Stack
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode" />
-</p>
+- 🔭 Working on web development projects.
+- 🌱 Learning modern Full Stack technologies.
+- 💡 Interested in creating useful digital experiences.
+- 🚀 Improving my development skills every day.
+- 🤝 Open to learning and collaboration.
 
 ---
 
-## 🚀 My Projects
+## ⚡ My Tech Arsenal
+
+<div align="center">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+### Database & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🎓 EducationSphere
+<h3 align="center">🎓 EducationSphere</h3>
 
-An educational platform designed for students to support digital learning.
+<div align="center">
 
-[View Repository →](https://github.com/Gauravgad/educationsphere)
+Student-focused educational platform.
+
+<a href="https://github.com/Gauravgad/educationsphere">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 </td>
 <td width="50%">
 
-### 🛒 E-Commerce
+<h3 align="center">🛒 E-Commerce</h3>
 
-A web development project focused on an online shopping experience.
+<div align="center">
 
-[Explore My Repositories →](https://github.com/Gauravgad?tab=repositories)
+An e-commerce web development project.
+
+<a href="https://github.com/Gauravgad?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 </td>
 </tr>
@@ -76,45 +106,78 @@ A web development project focused on an online shopping experience.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Dashboard
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Gauravgad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gauravgad&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravgad&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravgad&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Gauravgad&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=Gauravgad&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🎯 My 2026 Goals
+## 📈 Contribution Activity
 
-- [ ] Strengthen JavaScript fundamentals.
-- [ ] Master React.js.
-- [ ] Improve Node.js and Express.js skills.
-- [ ] Learn advanced MongoDB.
-- [ ] Build more full-stack applications.
-- [ ] Contribute to open-source projects.
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gauravgad&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🎯 My Developer Roadmap
+
+```text
+Frontend Development
+  ├── HTML & CSS           ✔
+  ├── JavaScript           📚
+  └── React.js             🌱
+
+Backend Development
+  ├── Node.js              🌱
+  ├── Express.js           🌱
+  └── MongoDB              🌱
+
+Future Goals
+  ├── Full Stack Projects
+  ├── REST APIs
+  ├── Authentication
+  └── Open Source
+```
+
+---
+
+## 🏆 My 2026 Mission
+
+- [ ] Build responsive web applications.
+- [ ] Strengthen JavaScript fundamentals.
+- [ ] Master React.js.
+- [ ] Develop backend APIs.
+- [ ] Work with MongoDB.
+- [ ] Build complete full-stack projects.
+- [ ] Contribute to open source.
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/Gauravgad">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-### 💙 Code • Create • Innovate
+### 💻 THINK · CODE · CREATE · REPEAT
 
-*Thanks for visiting my profile!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:020617&height=120&section=footer"/>
 
 </div>
